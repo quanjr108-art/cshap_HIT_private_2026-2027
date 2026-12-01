@@ -1,0 +1,7 @@
+E:\Game_HIT\Buoi3\cau_4\cau_4\bin\Debug\cau_4.exe.config
+E:\Game_HIT\Buoi3\cau_4\cau_4\bin\Debug\cau_4.exe
+E:\Game_HIT\Buoi3\cau_4\cau_4\bin\Debug\cau_4.pdb
+E:\Game_HIT\Buoi3\cau_4\cau_4\obj\Debug\cau_4.csproj.AssemblyReference.cache
+E:\Game_HIT\Buoi3\cau_4\cau_4\obj\Debug\cau_4.csproj.CoreCompileInputs.cache
+E:\Game_HIT\Buoi3\cau_4\cau_4\obj\Debug\cau_4.exe
+E:\Game_HIT\Buoi3\cau_4\cau_4\obj\Debug\cau_4.pdb
